@@ -1,0 +1,281 @@
+# ✈️ IconData - Favorite Flight Manager App
+
+Mục tiêu: Danh sách icon cần dùng để đáp ứng đúng yêu cầu đề Favorite Flight Manager App
+(Home, Add Flight, Flight Detail/Edit, Completed Flights, Bottom Tab).
+
+## Import
+```javascript
+import { Ionicons } from '@expo/vector-icons';
+```
+
+## Usage
+```javascript
+<Ionicons name="icon-name" size={24} color="color" />
+```
+
+---
+
+## 📋 Icons by Screen
+
+### HomeScreen - Flight List (Task 1)
+| Icon | Name | Size | Purpose |
+|------|------|------|---------|
+| ✈️ | `airplane-outline` | 80 | Empty state |
+| ➕ | `add` | 28 | Add Flight (FAB) |
+| ✈️ | `airplane-outline` | 24 | Flight card icon |
+| ⭐ | `star` / `star-outline` | 16 | Rating stars |
+| ➡️ | `chevron-forward` | 18 | Tapping item → Flight Detail |
+
+### Add Flight Screen (Task 2)
+| Icon | Name | Size | Purpose |
+|------|------|------|---------|
+| ✈️ | `airplane-outline` | 64 | Header |
+| ✅ | `checkmark-circle` | 20 | Save new flight |
+| ❌ | `close-circle` | 20 | Back/Cancel |
+
+### Flight Detail / Edit Screen (Task 3)
+| Icon | Name | Size | Purpose |
+|------|------|------|---------|
+| ✏️ | `create-outline` | 64 | Header |
+| 💾 | `save-outline` | 20 | Update button |
+| 🔄 | `sync-outline` | 20 | Toggle Completed/Upcoming |
+| 🗑️ | `trash-outline` | 20 | Delete button |
+| ⬅️ | `arrow-back-outline` | 18 | Back button |
+
+### Completed Flights Screen (Task 4)
+| Icon | Name | Size | Purpose |
+|------|------|------|---------|
+| ✅ | `checkmark-done-circle` | 48 | Header |
+| ✅ | `checkmark-done-circle-outline` | 80 | Empty state |
+| 🧮 | `calculator` | 24 | Summary card |
+
+### Bottom Tab Navigation (Task 1)
+| Icon | Name | Size | Purpose |
+|------|------|------|---------|
+| 🏠 | `home` / `home-outline` | var | Home tab |
+| ✅ | `checkmark-circle` / `checkmark-circle-outline` | var | Completed tab |
+
+---
+
+## ⭐ Rating Helper
+```javascript
+const renderStars = (rating) => {
+  const safeRating = Math.max(1, Math.min(5, Number(rating) || 1));
+  return Array.from({ length: 5 }, (_, index) => (
+    <Ionicons
+      key={index}
+      name={index < safeRating ? 'star' : 'star-outline'}
+      size={16}
+      color={index < safeRating ? '#FFC107' : colors.textSecondary}
+    />
+  ));
+};
+```
+
+## ✅ Status Helper (Completed / Upcoming)
+```javascript
+const statusConfig = {
+  completed: {
+    label: 'Completed',
+    icon: 'checkmark-circle',
+    color: colors.success,
+  },
+  upcoming: {
+    label: 'Upcoming',
+    icon: 'time-outline',
+    color: colors.warning,
+  },
+};
+```
+
+---
+
+# 🎨 Icon Reference Guide - Ionicons
+
+## Icons Used for Assignment Features
+
+---
+
+## 🏠 HomeScreen Icons (Task 1)
+
+### 1. Empty State
+```javascript
+<Ionicons name="airplane-outline" size={80} color={colors.textSecondary} />
+```
+
+### 2. Floating Add Button
+```javascript
+<Ionicons name="add" size={28} color="#FFFFFF" />
+```
+
+### 3. Flight Card Leading Icon
+```javascript
+<Ionicons name="airplane-outline" size={24} color={colors.primary} />
+```
+
+### 4. Navigate Indicator
+```javascript
+<Ionicons name="chevron-forward" size={18} color={colors.textSecondary} />
+```
+
+---
+
+## ➕ Add Flight Screen Icons (Task 2)
+
+### 1. Header Icon
+```javascript
+<Ionicons name="airplane-outline" size={64} color={colors.primary} />
+```
+
+### 2. Add Action
+```javascript
+<Ionicons name="checkmark-circle" size={20} color="#FFFFFF" />
+```
+
+### 3. Back/Cancel Action
+```javascript
+<Ionicons name="close-circle" size={20} color="#FFFFFF" />
+```
+
+---
+
+## ✏️ Flight Detail / Edit Screen Icons (Task 3)
+
+### 1. Header Icon
+```javascript
+<Ionicons name="create-outline" size={64} color={colors.primary} />
+```
+
+### 2. Update Button
+```javascript
+<Ionicons name="save-outline" size={20} color="#FFFFFF" />
+```
+
+### 3. Toggle Completed/Upcoming
+```javascript
+<Ionicons name="sync-outline" size={20} color="#FFFFFF" />
+```
+
+### 3b. Optional status icon in row/card
+```javascript
+<Ionicons
+  name={flight.completed ? 'checkmark-circle' : 'time-outline'}
+  size={18}
+  color={flight.completed ? colors.success : colors.warning}
+/>
+```
+
+### 4. Delete Button
+```javascript
+<Ionicons name="trash-outline" size={20} color="#FFFFFF" />
+```
+
+### 5. Back Button
+```javascript
+<Ionicons name="arrow-back-outline" size={18} color="#FFFFFF" />
+```
+
+---
+
+## ✅ Completed Flights Screen Icons (Task 4)
+
+### 1. Header
+```javascript
+<Ionicons name="checkmark-done-circle" size={48} color={colors.success} />
+```
+
+### 2. Empty State
+```javascript
+<Ionicons name="checkmark-done-circle-outline" size={80} color={colors.textSecondary} />
+```
+
+### 3. Summary Section
+```javascript
+<Ionicons name="calculator" size={24} color={colors.primary} />
+```
+
+### 4. Optional count rows
+```javascript
+<Ionicons name="checkmark-circle-outline" size={18} color={colors.success} />
+<Ionicons name="time-outline" size={18} color={colors.warning} />
+```
+
+---
+
+## 🔄 Bottom Tab Navigator Icons
+
+### Home Tab
+```javascript
+// Active
+<Ionicons name="home" size={size} color={color} />
+
+// Inactive
+<Ionicons name="home-outline" size={size} color={color} />
+```
+
+### Completed Tab
+```javascript
+// Active
+<Ionicons name="checkmark-circle" size={size} color={color} />
+
+// Inactive
+<Ionicons name="checkmark-circle-outline" size={size} color={color} />
+```
+
+---
+
+## 📌 Required Action Icons Checklist (Task 5 feedback UX)
+
+- Add success: `checkmark-circle`
+- Update success: `save-outline` + `checkmark-circle`
+- Toggle success: `sync-outline`
+- Delete confirm/action: `trash-outline`
+- Validation/error hint (optional): `alert-circle-outline`
+
+---
+
+## 📏 Size Guide
+
+| Size | Use Case |
+|------|----------|
+| 16 | Rating stars |
+| 18 | Back / chevron indicators |
+| 20 | Action buttons |
+| 24 | Flight card icon |
+| 28 | FAB |
+| 48 | Section header icon |
+| 64 | Form/detail header icon |
+| 80 | Empty states |
+
+---
+
+## 🌈 Color Notes
+
+```javascript
+colors.primary       // Main app color
+colors.textSecondary // Neutral icon color
+colors.success       // Completed status
+colors.warning       // Upcoming status
+"#FFC107"            // Rating stars
+"#FFFFFF"            // Icons on colored buttons
+```
+
+---
+
+## 💡 Best Practices
+
+1. Dùng cùng icon cho cùng hành động ở mọi màn hình.
+2. Active tab dùng icon solid, inactive dùng outline.
+3. Luôn hiển thị đủ 5 sao khi render rating.
+4. Completed dùng xanh (`colors.success`), Upcoming dùng cam (`colors.warning`).
+5. Ưu tiên icon rõ nghĩa để giám khảo đối chiếu nhanh theo từng task.
+
+---
+
+## 🔗 Resources
+- Ionicons list: https://icons.expo.fyi/Index/Ionicons
+- Ionicons docs: https://ionic.io/ionicons
+
+---
+
+Last Updated: March 1, 2026

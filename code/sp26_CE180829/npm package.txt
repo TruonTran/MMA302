@@ -1,0 +1,54 @@
+NPM Package Guide - Favorite Flight Manager App
+
+Mục tiêu: Cài đúng package để chạy app quản lý chuyến bay yêu thích bằng Expo,
+Bottom Tab Navigator và AsyncStorage.
+
+### 1) Cài nhanh (khuyến nghị)
+```bash
+npm install @react-native-async-storage/async-storage @react-native-picker/picker @react-navigation/bottom-tabs @react-navigation/native @react-navigation/native-stack expo expo-linear-gradient expo-sqlite expo-status-bar react react-native react-native-safe-area-context react-native-screens
+```
+
+### 2) Cài theo nhóm chức năng
+```bash
+# Navigation
+npm install @react-navigation/native @react-navigation/bottom-tabs @react-navigation/native-stack
+
+# Local storage (bắt buộc theo đề)
+npm install @react-native-async-storage/async-storage
+
+# Picker UI (nếu dùng)
+npm install @react-native-picker/picker
+
+# Expo + React Native core
+npm install expo react react-native expo-status-bar
+
+# Native dependencies cho React Navigation và UI
+npm install react-native-safe-area-context react-native-screens expo-linear-gradient
+
+
+### 3) Chạy project
+```bash
+npm install
+npm run start
+```
+
+### 4) Dependencies hiện tại (theo package.json)
+```json
+{
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native-picker/picker": "^2.11.4",
+    "@react-navigation/bottom-tabs": "^7.7.1",
+    "@react-navigation/native": "^7.1.19",
+    "@react-navigation/native-stack": "^7.6.1",
+    "expo": "~54.0.20",
+    "expo-linear-gradient": "~15.0.7",
+    "expo-sqlite": "^16.0.8",
+    "expo-status-bar": "~3.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0"
+  }
+}
+```

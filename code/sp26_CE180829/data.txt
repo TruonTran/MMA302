@@ -1,0 +1,84 @@
+{
+  "flights": [
+    {
+      "id": "1",
+      "name": "VN123",
+      "address": "Ho Chi Minh City – Hanoi",
+      "type": "Ho Chi Minh City – Hanoi",
+      "rating": 5,
+      "completed": true
+    },
+    {
+      "id": "2",
+      "name": "VJ456",
+      "address": "Hanoi – Da Nang",
+      "type": "VietJet Air",
+      "rating": 4,
+      "completed": false
+    },
+    {
+      "id": "3",
+      "name": "QH789",
+      "address": "Da Nang – Phu Quoc",
+      "type": "Bamboo Airways",
+      "rating": 3,
+      "completed": true
+    },
+    {
+      "id": "4",
+      "name": "VN220",
+      "address": "Ho Chi Minh City – Singapore",
+      "type": "Vietnam Airlines",
+      "rating": 5,
+      "completed": false
+    },
+    {
+      "id": "5",
+      "name": "VJ880",
+      "address": "Hanoi – Bangkok",
+      "type": "VietJet Air",
+      "rating": 2,
+      "completed": false
+    },
+    {
+      "id": "6",
+      "name": "QH310",
+      "address": "Ho Chi Minh City – Quy Nhon",
+      "type": "Bamboo Airways",
+      "rating": 4,
+      "completed": true
+    },
+    {
+      "id": "7",
+      "name": "VN555",
+      "address": "Da Nang – Seoul",
+      "type": "Vietnam Airlines",
+      "rating": 5,
+      "completed": true
+    },
+    {
+      "id": "8",
+      "name": "VJ999",
+      "address": "Ho Chi Minh City – Tokyo",
+      "type": "VietJet Air",
+      "rating": 3,
+      "completed": false
+    },
+    {
+      "id": "9",
+      "name": "QH102",
+      "address": "Hanoi – Kuala Lumpur",
+      "type": "Bamboo Airways",
+      "rating": 4,
+      "completed": false
+    },
+    {
+      "id": "10",
+      "name": "VN777",
+      "address": "Phu Quoc – Ho Chi Minh City",
+      "type": "Vietnam Airlines",
+      "rating": 5,
+      "completed": true
+    }
+  ]
+}

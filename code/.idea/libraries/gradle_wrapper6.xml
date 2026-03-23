@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="gradle-wrapper6">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/slot2/Hello/node_modules/@react-native/gradle-plugin/gradle/wrapper/gradle-wrapper.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
